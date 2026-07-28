@@ -1,0 +1,30 @@
+import java.util.Arrays;
+
+public class KthSmallestElement {
+
+// Method to find the Kth smallest element
+public static int findKthSmallest(int[] arr, int k) {
+Arrays.sort(arr);
+
+if (k > 0 && k <= arr.length) {
+return arr[k - 1];
+} else {
+throw new IllegalArgumentException("Invalid value of k");
+}
+}
+
+public static void main(String[] args) {
+// Array of integers
+int[] numbers = {12, 3, 5, 7, 19, 26, 4};
+
+// Value of k
+int k = 3;
+
+try {
+int result = findKthSmallest(numbers, k);
+System.out.println("The " + k + "rd smallest element is: " + result);
+} catch (IllegalArgumentException e) {
+System.out.println(e.getMessage());
+}
+}
+}
