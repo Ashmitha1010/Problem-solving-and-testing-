@@ -1,0 +1,26 @@
+public class MaximumElement {
+
+// Method to find the maximum element in the array
+public static int findMaximum(int[] arr) {
+int max = arr[0];
+
+for (int i = 1; i < arr.length; i++) {
+if (arr[i] > max) {
+max = arr[i];
+}
+}
+
+return max;
+}
+
+public static void main(String[] args) {
+// Array of n integers
+int[] numbers = {12, 45, 7, 89, 23, 56, 91, 34};
+
+// Find the maximum element
+int max = findMaximum(numbers);
+
+// Display the result
+System.out.println("Maximum element in the array is: " + max);
+}
+}
